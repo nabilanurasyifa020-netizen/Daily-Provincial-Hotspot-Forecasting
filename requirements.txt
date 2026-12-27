@@ -1,1 +1,8 @@
-
+pandas
+numpy
+geopandas
+shapely
+scikit-learn
+tensorflow
+matplotlib
+seaborn
